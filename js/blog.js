@@ -6,24 +6,69 @@
 const posts = [
   {
     id: 2,
-    date: '2026-10-10',
+    date: '2026-11-04',
     title: 'Dark Tech #2: DevLog Sprint 2',
-    excerpt: 'Een terugblik op Sprint 2 van Studio Dark Tech.',
-    tag: 'PRIVACY',
+    excerpt: 'Na de herfstvakantie zijn we vol gas gegaan. De photobooth is eruit, de deepfake cinema is erin — en ik heb uitgezocht hoe we het technisch gaan realiseren.',
+    tag: 'FUNCTION CREEP',
     body: `
+      <h2>Gebruikerstesten</h2>
+      <p>Voor en na de herfstvakantie hebben we de resultaten van onze gebruikerstesten geëvalueerd. Daaruit bleek duidelijk dat de deepfake cinema het sterkste concept is. Het schokeffect is groter, de ervaring voelt authentieker, en het thema van function creep komt veel directer over: je denkt dat je naar een film kijkt, maar halverwege zie je je eigen gezicht op het scherm verschijnen.</p>
+      <p>De photobooth viel daarmee af — leuk concept, maar minder impactvol als ervaring.</p>
+
       <h2>Wat heb ik gedaan in Sprint 2?</h2>
+      <h3>Technisch onderzoek: hoe realiseren we dit?</h3>
+      <p>Zodra de keuze voor de deepfake cinema vaststond, ben ik zelf gaan uitzoeken hoe we dit technisch kunnen bouwen. Ik ben daarvoor op een opensource tool gekomen: <a href="https://github.com/hacksider/Deep-Live-Cam" target="_blank">Deep-Live-Cam</a> op GitHub. Die heb ik getest op mijn eigen laptop.</p>
+
+      <h3>Technisch plan van aanpak</h3>
+      <p>Op basis van mijn onderzoek heb ik een technisch plan geschreven. Die ziet er zo uit:</p>
       <ul>
-        <li></li>
+        <li>Een camera bij de ingang detecteert het gezicht van de student bij binnenkomst → <code>student.jpg</code> wordt opgeslagen</li>
+        <li>De educatieve film (<code>intro.mp4</code>) begint te spelen</li>
+        <li>Op de achtergrond swapt Deep-Live-Cam het gezicht van de student in het twist-fragment van de film</li>
+        <li>Halverwege de film wisselt de player naar <code>twist_swapped.mp4</code> — de student ziet zichzelf</li>
+        <li>Na afloop wordt alles verwijderd en wacht het systeem op de volgende bezoeker</li>
       </ul>
+
+      <h3>User stories Sprint 2</h3>
+      <p>Na het technisch plan heb ik user stories opgesteld voor de komende sprint, zodat we als groep weten wie wat bouwt en waar iedereen mee bezig is.</p>
+
+      <h3>De educatieve film</h3>
+      <p>Ik heb ook de video in elkaar gezet die we gebruiken als het educatieve filmpje — het stuk dat de student te zien krijgt voordat zijn eigen gezicht verschijnt. Dit heb ik met behulp van Clipchamp samengesteld.</p>
+
+      <img src="images/filmen1.jpg" alt="Filmset: acteurs achter laptops, telefoon op beker als camera" style="max-width:100%;margin:16px 0;">
+      <p><em>Figuur 1: Setup voor de opnames: telefoon op een beker als vaste camera.</em></p>
+
+      <img src="images/filmen2.jpg" alt="Regisseur tijdens de opnames" style="max-width:100%;margin:16px 0;">
+      <p><em>Figuur 2: Regisseur tijdens de opnames.</em></p>
+
+      <img src="images/filmen3.jpg" alt="Achter de schermen tijdens de filmopnames" style="max-width:100%;margin:16px 0;">
+      <p><em>Figuur 3: Achter de schermen tijdens de filmopnames.</em></p>
+
+      <img src="images/filmEdit1.png" alt="Screenshot van Clipchamp tijdens het monteren van de educatieve film" style="max-width:100%;margin:16px 0;">
+      <p><em>Figuur 4: De montage in Clipchamp — hier komt alles samen: scènes knippen, timing aanpassen, en de film klaar maken om te installeren.</em></p>
+
+      <h2>Expo op Society 5.0</h2>
+      <p>Op de dag van de expo had ik meerdere taken: de kunstinstallatie helpen opzetten, de reacties van bezoekers vastleggen als feedback, en mensen een korte uitleg geven als ze bij onze tafel langskwamen en vragen hadden.</p>
+      <p>Het opzetten kostte meer tijd dan verwacht — op locatie merk je pas wat er mis kan gaan. De belichting, het werkend krijgen van de monitor. Als groep liepen we tegen een aantal technische problemen aan, maar de installatie stond uiteindelijk en de eerste bezoekers konden er gebruik van maken.</p>
+      <p>Het vastleggen van reacties was het interessantste deel van de dag. Mensen kwamen langs zonder te weten wat ze konden verwachten, en het moment waarop hun eigen gezicht op het scherm verscheen zorgde elke keer voor een echte reactie — vaak lachen, soms even schrikken. Dat bevestigde namelijk dat het concept werkt.</p>
+
+      <img src="images/society1.jpg" alt="Gebruiker in de deepfake cinema installatie bij Society 5.0" style="max-width:100%;margin:16px 0;">
+      <p><em>Figuur 5: Gebruiker die onze deepfake cinema gebruikt.</em></p>
+
+      <img src="images/society2.jpg" alt="Setup op de expo bij Society 5.0" style="max-width:100%;margin:16px 0;">
+      <p><em>Figuur 6: Setup op de expo: 2 laptops nodig door technische problemen :(</em></p>
 
       <h2>Wat werkte goed en wat niet?</h2>
       <h3>Goed:</h3>
       <ul>
-        <li></li>
+        <li>Door de gebruikerstesten staat de keuze voor de deepfake cinema vast.</li>
+        <li>Het technisch plan heeft geholpen — iedereen wist wat hij moest doen</li>
+        <li>Educatieve video is af</li>
+        <li>De observaties en feedback van testers/gebruikers zijn uitgewerkt. Zo werd duidelijk welke problemen bij meerdere mensen terugkwamen.</li>
       </ul>
       <h3>Minder goed:</h3>
       <ul>
-        <li></li>
+        <li>Op de expo kwamen we als groep nog dingen tegen die we thuis niet hadden getest. Eerder op locatie testen had echt geholpen</li>
       </ul>
     `
   },
@@ -38,7 +83,7 @@ const posts = [
 
       <h2>Wat heb ik gedaan in Sprint 1?</h2>
       <h3>Individueel:</h3>
-      <ul> 
+      <ul>
         <li>Ethische analyse afgemaakt over de dark value: verspilling en milieuschade<br></li>
         <li>Concepten bedacht en besproken<br></li>
         <li>prototypes gebouwd<br></li>
@@ -62,17 +107,17 @@ const posts = [
       </ul>
       <br><br>
       <h2>Prototype 1</h2>
-      <img src="images/photobooth1.jpg" alt="Beschrijving" style="max-width:50%;margin:16px 0;">
-      <img src="images/photobooth2.jpg" alt="Beschrijving" style="max-width:50%;margin:16px 0;">
-      <img src="images/photobooth3.jpg" alt="Beschrijving" style="max-width:50%;margin:16px 0;">
-      <img src="images/photobooth4.jpg" alt="Beschrijving" style="max-width:50%;margin:16px 0;">
+      <img src="images/photobooth1.jpg" alt="Kartonnen model van de photobooth installatie" style="max-width:50%;margin:16px 0;">
+      <img src="images/photobooth2.jpg" alt="Zijaanzicht photobooth prototype" style="max-width:50%;margin:16px 0;">
+      <img src="images/photobooth3.jpg" alt="Detail van de photobooth constructie" style="max-width:50%;margin:16px 0;">
+      <img src="images/photobooth4.jpg" alt="Overzicht photobooth prototype met weegschaal" style="max-width:50%;margin:16px 0;">
       <p>De photobooth: een student maakt een leuke foto, maar staat ongemerkt op een weegschaal en de foto wordt opgeslagen en geanalyseerd.</p>
       <h2>Prototype 2</h2>
-      <img src="images/rfid1.jpg" alt="Beschrijving" style="max-width:50%;margin:16px 0;">
+      <img src="images/rfid1.jpg" alt="Kartonnen model van de RFID-scanner installatie" style="max-width:50%;margin:16px 0;">
       <p>De RFID-scanner: de student scant zijn studentenpas bij het kunstwerk, terwijl er ondertussen data over hem wordt verzameld.</p>
       <h2>Prototype 3</h2>
-      <img src="images/cinema1.jpg" alt="Beschrijving" style="max-width:50%;margin:16px 0;">
-      <img src="images/cinema2.jpg" alt="Beschrijving" style="max-width:50%;margin:16px 0;">
+      <img src="images/cinema1.jpg" alt="Kartonnen model van de filminstallatie — donkere ruimte met stoel en scherm" style="max-width:50%;margin:16px 0;">
+      <img src="images/cinema2.jpg" alt="Zijaanzicht filminstallatie prototype" style="max-width:50%;margin:16px 0;">
       <p>De filminstallatie: een donkere ruimte met een film die normaal lijkt, totdat je eigen gezicht op het scherm verschijnt.</p>
     `
   }
@@ -106,7 +151,6 @@ function renderGrid() {
     </a>
   `).join('');
 
-  // trigger reveal on cards
   const reveals = document.querySelectorAll('.reveal');
   const io = new IntersectionObserver(entries => {
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
