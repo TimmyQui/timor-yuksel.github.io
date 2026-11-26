@@ -5,6 +5,58 @@
 
 const posts = [
   {
+    id: 3,
+    date: '2026-11-24',
+    title: 'Dark Tech #3: DevLog Sprint 3',
+    excerpt: 'Deze sprint hebben we de deepfake cinema echt gebouwd. Daarnaast heb ik het script voor de film en de introductie van het adviesrapport geschreven.',
+    tag: 'FUNCTION CREEP',
+    body: `
+
+      <h2>Wat heb ik gedaan in Sprint 3?</h2>
+      <h3>Sprint board en user stories</h3>
+      <p>Ik ben de sprint begonnen met het opzetten van de sprint board en het aanmaken van de user stories. Zo wist iedereen in het team wat er die sprint gedaan moest worden en wie wat pakte.</p>
+
+      <h3>AI-ontwerp van de installatie</h3>
+      <p>Ik heb een AI-ontwerp gemaakt van hoe de installatie eruit moet komen te zien. Handig om vooraf te visualiseren hoe alles in de ruimte past — en om op één lijn te blijven met de rest van het team over hoe het er uiteindelijk uit moet zien.</p>
+      <img src="images/aiontwerp.png" alt="AI-ontwerp van de deepfake cinema installatie"style="max-width:100%;margin:16px 0;">
+      <p><em>Figuur 1: AI-ontwerp van de deepfake cinema.</em></p>
+
+      <h3>Script voor het filmpje</h3>
+      <p>Ik heb het script geschreven voor de rustgevende film. De uitdaging daarbij was dat het rustgevend moest zijn — de bezoeker moet ontspannen kunnen zitten in de deepfake cinema en helemaal relaxed zijn. </p>
+
+      <h3>Introductie adviesrapport</h3>
+      <p>Ik heb de introductie geschreven voor ons adviesrapport. Daarin leg ik uit wat ons project is, wat function creep betekent en voor wie het rapport bedoeld is.</p>
+
+      <h3>Installatie bouwen</h3>
+      <p>En dan het leukste :) : de installatie daadwerkelijk bouwen. Materialen kopen, de constructie opzetten. Op papier lijkt het simpel, maar zodra je fysiek bezig bent merk je dat er altijd dingen net anders uitpakken dan je gepland had.</p>
+
+      <img src="images/materiaalhalen.jpg" alt="Lopen met materialen voor de installatie" style="max-width:100%;margin:16px 0;">
+      <p><em>Figuur 2: Materialen halen voor de installatie.</em></p>
+
+      <img src="images/cinemaframe1.jpg" alt="Maken van de installatie" style="max-width:100%;margin:16px 0;">
+      <p><em>Figuur 3: Frame in elkaar zetten.</em></p>
+
+      <img src="images/cinemaframe2.jpg" alt="Maken van de installatie" style="max-width:100%;margin:16px 0;">
+      <p><em>Figuur 4: Frame opgezet.</em></p>
+
+      <img src="images/cinemaframe3.jpg" alt="Maken van de installatie" style="max-width:100%;margin:16px 0;">
+      <p><em>Figuur 5: Gordijnen eromheen geplaatst.</em></p>
+
+      <h2>Wat ging goed en wat ging minder goed?</h2>
+      <h3>Goed:</h3>
+      <ul>
+        <li>Het script is af en heeft de rustige toon die we wilden</li>
+        <li>Het sprint board en de user stories zorgden dat er geen onduidelijkheid was over wie wat deed</li>
+        <li>Met ze allen op 1 locatie afgesproken en de installatie meteen gebouwd. Daardoor liepen we tijdens het bouwen nauwelijks tegen problemen aan</li>
+      </ul>
+      <h3>Minder goed:</h3>
+      <ul>
+        <li>Binnen het budget blijven was lastig. Materialen zijn snel duurder dan je denkt, dus we moesten goed opletten wat we kochten</li>
+        <li>We hadden de deadline van het adviesrapport verkeerd in ons hoofd, waardoor we er op het laatst wat gehaast aan moesten werken.</li>
+      </ul>
+    `
+  },
+  {
     id: 2,
     date: '2026-11-04',
     title: 'Dark Tech #2: DevLog Sprint 2',
