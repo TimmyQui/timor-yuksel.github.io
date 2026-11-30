@@ -8,52 +8,79 @@ const posts = [
     id: 3,
     date: '2026-11-24',
     title: 'Dark Tech #3: DevLog Sprint 3',
-    excerpt: 'Deze sprint hebben we de deepfake cinema echt gebouwd. Daarnaast heb ik het script voor de film en de introductie van het adviesrapport geschreven.',
+    excerpt: 'Deze sprint heb ik het sprint board opgezet, een AI-ontwerp van de installatie gemaakt, het script voor de film en de introductie van het adviesrapport geschreven, en het frame van de deepfake cinema gebouwd.',
     tag: 'FUNCTION CREEP',
     body: `
 
+      <p><strong>In het kort:</strong> deze sprint heb ik het sprint board en de user stories opgezet, een AI-ontwerp van de installatie gemaakt, het script voor de rustgevende film en de introductie van ons adviesrapport geschreven, en het frame van de installatie gebouwd. Hieronder leg ik per taak uit wat ik moest doen, hoe ik het heb aangepakt, waar ik tegenaan liep, hoe ik dat heb opgelost en wat het resultaat is.</p>
+
       <h2>Wat heb ik gedaan in Sprint 3?</h2>
-      <h3>Sprint board en user stories</h3>
-      <p>Ik ben de sprint begonnen met het opzetten van de sprint board en het aanmaken van de user stories. Zo wist iedereen in het team wat er die sprint gedaan moest worden en wie wat pakte.</p>
 
-      <h3>AI-ontwerp van de installatie</h3>
-      <p>Ik heb een AI-ontwerp gemaakt van hoe de installatie eruit moet komen te zien. Handig om vooraf te visualiseren hoe alles in de ruimte past — en om op één lijn te blijven met de rest van het team over hoe het er uiteindelijk uit moet zien.</p>
-      <img src="images/aiontwerp.png" alt="AI-ontwerp van de deepfake cinema installatie"style="max-width:100%;margin:16px 0;">
-      <p><em>Figuur 1: AI-ontwerp van de deepfake cinema.</em></p>
+      <h3>1. Sprint board en user stories</h3>
+      <p><strong>Wat moest ik doen:</strong> zorgen dat het team aan het begin van de sprint wist wat er gedaan moest worden en wie wat oppakte.</p>
+      <p><strong>Hoe heb ik het aangepakt:</strong> ik heb een sprint board opgezet in Gitlab en daar de user stories voor deze sprint in gezet. Iedereen mocht zelf kiezen welke taken hij oppakte.</p>
+      <p><strong>Resultaat:</strong> omdat de taken voor het project duidelijk waren, ging het aanmaken van de user stories soepel. Er was de hele sprint geen onduidelijkheid over wie wat deed.</p>
 
-      <h3>Script voor het filmpje</h3>
-      <p>Ik heb het script geschreven voor de rustgevende film. De uitdaging daarbij was dat het rustgevend moest zijn — de bezoeker moet ontspannen kunnen zitten in de deepfake cinema en helemaal relaxed zijn. </p>
+      <h3>2. AI-ontwerp van de installatie</h3>
+      <p><strong>Wat moest ik doen:</strong> vooraf laten zien hoe de installatie eruit komt te zien, zodat het team op één lijn zit.</p>
+      <p><strong>Hoe heb ik het aangepakt:</strong> ik heb met één prompt een ontwerp van de deepfake cinema gemaakt in ChatGPT. Dit ontwerp gebruikten we als uitgangspunt voor het bouwen.</p>
+      <p><strong>Waar liep ik tegenaan:</strong> in het ontwerp werd het frame gemaakt van kapstokken. Toen we materialen gingen zoeken, bleken kapstokken van die hoogte te duur en moeilijk te vinden.</p>
+      <p><strong>Hoe heb ik dat opgelost:</strong> We hebben in de bouwmarkt naar een alternatief gezocht. Dat werden metalen buizen (zie onderdeel 5).</p>
+      <p><strong>Resultaat:</strong> het ontwerp gaf ons een duidelijk beeld van de installatie. Het frame hebben we aangepast aan wat haalbaar en betaalbaar was.</p>
+      <img src="images/aiontwerp.png" alt="AI-ontwerp van de deepfake cinema installatie" style="max-width:100%;margin:16px 0;">
+      <p><em>Figuur 1: Mijn AI-ontwerp van de deepfake cinema.</em></p>
 
-      <h3>Introductie adviesrapport</h3>
-      <p>Ik heb de introductie geschreven voor ons adviesrapport. Daarin leg ik uit wat ons project is, wat function creep betekent en voor wie het rapport bedoeld is.</p>
+      <h3>3. Script voor het filmpje</h3>
+      <p><strong>Wat moest ik doen:</strong> het script schrijven voor de rustgevende film die de bezoeker in de deepfake cinema te zien krijgt.</p>
+      <p><strong>Hoe heb ik het aangepakt:</strong> ik heb eerst online voorbeelden van scripts opgezocht en rustgevende filmpjes op YouTube bekeken. Zo zag ik hoe zulke video's zijn opgebouwd.</p>
+      <p><strong>Waar liep ik tegenaan:</strong> het moest echt rustgevend zijn. De bezoeker moet ontspannen in de cinema zitten, zodat het moment waarop zijn eigen gezicht verschijnt harder binnenkomt.</p>
+      <p><strong>Hoe heb ik dat opgelost:</strong> ik heb korte zinnen gebruikt en gezorgd voor een rustig tempo.</p>
+      <p><strong>Resultaat:</strong> het script is af en heeft de rustige toon die we wilden. Het team vond het er goed uitzien.</p>
 
-      <h3>Installatie bouwen</h3>
-      <p>En dan het leukste :) : de installatie daadwerkelijk bouwen. Materialen kopen, de constructie opzetten. Op papier lijkt het simpel, maar zodra je fysiek bezig bent merk je dat er altijd dingen net anders uitpakken dan je gepland had.</p>
+      <h3>4. Introductie adviesrapport</h3>
+      <p><strong>Wat moest ik doen:</strong> de introductie van ons adviesrapport schrijven.</p>
+      <p><strong>Hoe heb ik het aangepakt:</strong> in de introductie leg ik uit wat ons project is, wat function creep betekent en voor wie het rapport bedoeld is.</p>
+      <p><strong>Waar liep ik tegenaan:</strong> ik had verkeerd gekeken naar de deadline van het adviesrapport. Daardoor heb ik de groep er slecht over geïnformeerd, en zij wisten het dus ook niet. Hierdoor moesten we er op het laatst gehaast aan werken.</p>
+      <p><strong>Hoe heb ik dat opgelost:</strong> toen we het doorhadden, hebben we alle taken verdeeld zodat iedereen tegelijk aan zijn deel kon werken.</p>
+      <p><strong>Resultaat:</strong> de introductie is af en het rapport is op tijd ingeleverd.</p>
+
+      <h3>5. Installatie bouwen</h3>
+      <p><strong>Wat moest ik doen:</strong> samen met het team de deepfake cinema fysiek bouwen.</p>
+      <p><strong>Mijn aandeel:</strong> ik heb het materiaal uitgezocht en in de bouwmarkt getest hoe stevig het was. Daarna heb ik de metalen buizen in elkaar gezet tot het frame. Ook heb ik een camera in de hoek geplaatst, ter afleiding.</p>
+      <p><strong>Hoe heb ik het aangepakt:</strong> we hebben samen één dag op één locatie afgesproken om alles in één keer te bouwen. Dat was ook mijn verbeterpunt uit sprint 2: ruim van tevoren en op locatie testen.</p>
+      <p><strong>Waar liep ik tegenaan:</strong> de problemen zaten vooral in de bouwmarkt. Binnen het budget blijven was lastig, en PVC-buizen bleken bij het testen niet stabiel genoeg.</p>
+      <p><strong>Hoe heb ik dat opgelost:</strong> ik heb gezocht naar goedkopere opties die wel stevig genoeg waren, en heb daarom voor metalen buizen gekozen in plaats van PVC.</p>
+      <p><strong>Resultaat:</strong> de installatie staat met een stabiel frame. Doordat ik het materiaal vooraf had getest, liepen we tijdens het bouwen nergens tegenaan.</p>
 
       <img src="images/materiaalhalen.jpg" alt="Lopen met materialen voor de installatie" style="max-width:100%;margin:16px 0;">
       <p><em>Figuur 2: Materialen halen voor de installatie.</em></p>
 
-      <img src="images/cinemaframe1.jpg" alt="Maken van de installatie" style="max-width:100%;margin:16px 0;">
-      <p><em>Figuur 3: Frame in elkaar zetten.</em></p>
+      <img src="images/cinemaframe1.jpg" alt="Frame van de installatie in elkaar zetten" style="max-width:100%;margin:16px 0;">
+      <p><em>Figuur 3: De metalen buizen in elkaar zetten.</em></p>
 
-      <img src="images/cinemaframe2.jpg" alt="Maken van de installatie" style="max-width:100%;margin:16px 0;">
+      <img src="images/cinemaframe2.jpg" alt="Opgezet frame van de installatie" style="max-width:100%;margin:16px 0;">
       <p><em>Figuur 4: Frame opgezet.</em></p>
 
-      <img src="images/cinemaframe3.jpg" alt="Maken van de installatie" style="max-width:100%;margin:16px 0;">
+      <img src="images/cinemaframe3.jpg" alt="Gordijnen rond het frame van de installatie" style="max-width:100%;margin:16px 0;">
       <p><em>Figuur 5: Gordijnen eromheen geplaatst.</em></p>
 
       <h2>Wat ging goed en wat ging minder goed?</h2>
       <h3>Goed:</h3>
       <ul>
-        <li>Het script is af en heeft de rustige toon die we wilden</li>
-        <li>Het sprint board en de user stories zorgden dat er geen onduidelijkheid was over wie wat deed</li>
-        <li>Met ze allen op 1 locatie afgesproken en de installatie meteen gebouwd. Daardoor liepen we tijdens het bouwen nauwelijks tegen problemen aan</li>
+        <li>Ik heb het script afgemaakt met de rustige toon die we wilden.</li>
+        <li>Door het sprint board in GitHub dat ik heb opgezet, wist iedereen wie wat deed.</li>
+        <li>Ik heb het materiaal vooraf in de bouwmarkt getest, waardoor het bouwen zelf zonder problemen ging.</li>
+        <li>Ik heb mijn verbeterpunt uit sprint 2 toegepast: we hebben ruim van tevoren een dag gepland om de installatie op één locatie te bouwen en te testen.</li>
       </ul>
       <h3>Minder goed:</h3>
       <ul>
-        <li>Binnen het budget blijven was lastig. Materialen zijn snel duurder dan je denkt, dus we moesten goed opletten wat we kochten</li>
-        <li>We hadden de deadline van het adviesrapport verkeerd in ons hoofd, waardoor we er op het laatst wat gehaast aan moesten werken.</li>
+        <li>Ik had de deadline van het adviesrapport verkeerd gelezen en de groep niet goed geïnformeerd. Volgende keer zet ik deadlines meteen op het sprint board, zodat iedereen ze ziet.</li>
+        <li>Mijn AI-ontwerp ging uit van materialen (kapstokken) die te duur en moeilijk te vinden waren. Volgende keer check ik eerst of een ontwerp haalbaar is binnen het budget.</li>
+        <li>Ik heb deze sprint nog weinig geprogrammeerd.</li>
       </ul>
+
+      <h2>Volgende sprint</h2>
+      <p>In sprint 4 ga ik vooral aan de software werken die we voor de deepfake cinema gebruiken.</p>
     `
   },
   {
