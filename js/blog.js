@@ -5,6 +5,49 @@
 
 const posts = [
   {
+    id: 4,
+    date: '2026-12-16',
+    title: 'Dark Tech #4: DevLog Sprint 4',
+    excerpt: 'De laatste sprint: de constructie stond al, dus mijn werk zat in de software. De film werd korter, dus heb ik de deepfake sneller gemaakt.',
+    tag: 'FUNCTION CREEP',
+    body: `
+
+      <p><strong>In het kort:</strong> dit was de laatste sprint, en er was minder te doen aan het project zelf. De constructie van de deepfake cinema was al af en hoeft alleen nog naar school vervoerd te worden. De laatste taken voor het optimaliseren van de software hebben we over het hele team verdeeld. Mijn deel was de deepfake sneller maken, omdat de film van 7 naar 3 minuten ging. Daarnaast heb ik de user stories voor de sprint en het adviesrapport gemaakt, en hebben we als groep nog gebruikerstests gedaan.</p>
+
+      <h2>Wat heb ik gedaan in Sprint 4?</h2>
+
+      <h3>1. User stories</h3>
+      <p><strong>Wat moest ik doen:</strong> zorgen dat het team aan het begin van de sprint wist wat er gedaan moest worden.</p>
+      <p><strong>Hoe heb ik het aangepakt:</strong> ik heb de user stories voor deze sprint aangemaakt op het sprint board.</p>
+      <!-- TODO: nog iets over hoe het ging of wat het opleverde? -->
+
+      <h3>2. User stories voor het adviesrapport</h3>
+      <p><strong>Wat moest ik doen:</strong> de taken voor het adviesrapport op het sprint board zetten.</p>
+      <p><strong>Hoe heb ik het aangepakt:</strong> ik heb user stories gemaakt voor de onderdelen van het adviesrapport, zodat ze op het sprint board stonden. Ze gaan over de laatste dingen die het rapport nog nodig had: bronverwijzingen bij de theorie, duidelijk maken voor welk type school het advies is, bijlagen toevoegen, de tekst controleren op taalfouten, en elkaars hoofdstukken nakijken zodat het rapport als één geheel leest.</p>
+      <img src="images/UserAdvies.png" alt="User stories voor het adviesrapport op het sprint board in GitLab" style="max-width:100%;margin:16px 0;">
+      <p><em>Figuur 1: De user stories voor het adviesrapport in GitLab.</em></p>
+
+      <h3>3. De deepfake sneller maken</h3>
+      <p><strong>Wat moest ik doen:</strong> de deepfake-software sneller maken. Eerst duurde de video 7 minuten, en dat gaf de software genoeg tijd om het gezicht van de bezoeker in de film te zetten. Nu duurt de video 3 minuten, dus moest alles een stuk sneller.</p>
+      <p><strong>Resultaat:</strong> ik heb de software sneller gemaakt, zodat het gezicht van de bezoeker ook in de kortere video op tijd in beeld komt.</p>
+
+      <h3>4. Gebruikerstests</h3>
+      <p>Als groep hebben we nog gebruikerstests uitgevoerd met de installatie, binnen ons eigen groepje. Daaruit bleek dat de belichting in de deepfake cinema nog beter moet.</p>
+
+      <h2>Wat ging goed en wat ging minder goed?</h2>
+      <h3>Goed:</h3>
+      <ul>
+        <li>In sprint 3 schreef ik dat ik deze sprint aan de software wilde werken, en dat is ook gelukt.</li>
+        <li>De deepfake is snel genoeg voor de kortere video van 3 minuten.</li>
+      </ul>
+      <h3>Minder goed:</h3>
+      <ul>
+        <li>Uit de gebruikerstests bleek dat de belichting in de cinema nog niet goed genoeg is. Dat hadden we eerder kunnen testen.</li>
+        <li>Van de gebruikerstests heb ik geen foto's gemaakt, dus ik kan ze hier niet goed laten zien. Volgende keer leg ik zoiets beter vast.</li>
+      </ul>
+    `
+  },
+  {
     id: 3,
     date: '2026-11-24',
     title: 'Dark Tech #3: DevLog Sprint 3',
